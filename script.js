@@ -7,8 +7,8 @@ const fallbackTitles = [
         "year": 2026,
         "duration": "In cinemas 18 Dec",
         "description": "Earth's heroes face a threat big enough to bring old and new allies together.",
-        "image": "images/aven.webp",
-        "video": "images/movies/15-second/Avengers__Doomsday___Final_Trailer___In_Theaters_December_18(144p).mp4"
+        "image": "aven.webp",
+        "video": "Avengers__Doomsday___Final_Trailer___In_Theaters_December_18(144p).mp4"
     },
     {
         "id": 14,
@@ -18,8 +18,8 @@ const fallbackTitles = [
         "year": 2026,
         "duration": "In cinemas 18 Dec",
         "description": "The next chapter of the desert saga tests the price of power and loyalty.",
-        "image": "images/Dune-part-3.webp",
-        "video": "images/movies/15-second/Dune__Part_Three___Final_Trailer(144p).mp4"
+        "image": "Dune-part-3.webp",
+        "video": "Dune__Part_Three___Final_Trailer(144p).mp4"
     },
     {
         "id": 15,
@@ -29,8 +29,8 @@ const fallbackTitles = [
         "year": 2026,
         "duration": "In cinemas 25 Dec",
         "description": "The famous game spills into the real world and the players must face it again.",
-        "image": "images/jemanji.webp",
-        "video": "images/movies/15-second/JUMANJI__OPEN_WORLD_-_New_Trailer__4K_(144p).mp4"
+        "image": "jemanji.webp",
+        "video": "movies/15-second/JUMANJI__OPEN_WORLD_-_New_Trailer__4K_(144p).mp4"
     },
     {
         "id": 16,
@@ -40,8 +40,8 @@ const fallbackTitles = [
         "year": 2026,
         "duration": "In cinemas 23 Dec",
         "description": "Red takes on a new challenge: family life, with trouble close behind.",
-        "image": "images/Angry-birds-3.jpg",
-        "video": "images/movies/15-second/The_Angry_Birds_Movie_3___Official_Trailer_2__2026_Movie_(144p).mp4"
+        "image": "Angry-birds-3.jpg",
+        "video": "The_Angry_Birds_Movie_3___Official_Trailer_2__2026_Movie_(144p).mp4"
     },
     {
         "id": 17,
@@ -51,8 +51,8 @@ const fallbackTitles = [
         "year": 2026,
         "duration": "Netflix 18 Dec",
         "description": "A detective in a retro-futuristic city is drawn into a murder mystery.",
-        "image": "images/ray-gunn.webp",
-        "video": "images/movies/15-second/Ray_Gunn___Official_Trailer___Netflix(144p).mp4"
+        "image": "ray-gunn.webp",
+        "video": "Ray_Gunn___Official_Trailer___Netflix(144p).mp4"
     },
     {
         "id": 18,
@@ -62,8 +62,8 @@ const fallbackTitles = [
         "year": 2026,
         "duration": "Disney+ 4 Dec",
         "description": "A family holiday getaway brings Greg a fresh round of festive chaos.",
-        "image": "images/dairy-whipy.webp",
-        "video": "images/movies/15-second/Diary_of_a_Wimpy_Kid_Christmas__The_Getaway___Streaming_December_4_on_Disney_(144p).mp4"
+        "image": "dairy-whipy.webp",
+        "video": "Diary_of_a_Wimpy_Kid_Christmas__The_Getaway___Streaming_December_4_on_Disney_(144p).mp4"
     },
     {
         "id": 1,
@@ -73,8 +73,8 @@ const fallbackTitles = [
         "year": 2026,
         "duration": "2h 08m",
         "description": "A daring crew follows a mysterious signal beyond the edge of known space.",
-        "image": "images/beyond-uknown.webp",
-        "video": "images/movies/15-second/Beyond_The_Unknown(144p).mp4"
+        "image": "beyond-uknown.webp",
+        "video": "Beyond_The_Unknown(144p).mp4"
     },
     {
         "id": 2,
@@ -84,8 +84,8 @@ const fallbackTitles = [
         "year": 2025,
         "duration": "2h 17m",
         "description": "A worker on a space colony mission is reprinted into a new body each time he dies.",
-        "image": "images/mic-17.jpg",
-        "video": "images/movies/15-second/Mickey_17___Official_Trailer(144p).mp4"
+        "image": "mic-17.jpg",
+        "video": "Mickey_17___Official_Trailer(144p).mp4"
     },
     {
         "id": 3,
@@ -95,8 +95,8 @@ const fallbackTitles = [
         "year": 2025,
         "duration": "10 episodes",
         "description": "A nature series exploring the wildlife and landscapes of North and South America.",
-        "image": "images/ameri.webp",
-        "video": "images/movies/15-second/Tom_Hanks_Narrates_This_Epic_10-Part_Event___First_Look___The_Americas___NBC(144p).mp4"
+        "image": "ameri.webp",
+        "video": "/movies/15-second/Tom_Hanks_Narrates_This_Epic_10-Part_Event___First_Look___The_Americas___NBC(144p).mp4"
     },
     {
         "id": 4,
@@ -106,8 +106,8 @@ const fallbackTitles = [
         "year": 2025,
         "duration": "4 episodes",
         "description": "A family's life is turned upside down when their teenage son is arrested for a serious crime.",
-        "image": "images/adole.webp",
-        "video": "images/movies/15-second/Adolescence___Official_Trailer___Netflix(144p).mp4"
+        "image": "adole.webp",
+        "video": "Adolescence___Official_Trailer___Netflix(144p).mp4"
     },
     {
         "id": 5,
@@ -117,7 +117,7 @@ const fallbackTitles = [
         "year": 2025,
         "duration": "2h 50m",
         "description": "Ethan Hunt and his team race to stop a rogue artificial intelligence.",
-        "image": "images/tomcruise.webp",
+        "image": "tomcruise.webp",
     },
     {
         "id": 6,
@@ -127,7 +127,7 @@ const fallbackTitles = [
         "year": 2025,
         "duration": "10 episodes",
         "description": "A new film studio boss struggles to balance art, money and very large egos.",
-        "image": "images/stu.jpg",
+        "image": "stu.jpg",
     },
     {
         "id": 7,
@@ -137,8 +137,8 @@ const fallbackTitles = [
         "year": 2025,
         "duration": "1h 35m",
         "description": "David Attenborough looks at the wonders of the ocean, the dangers it faces and how it can recover.",
-        "image": "images/ocean.jpg",
-        "video": "images/movies/15-second/OCEAN_with_David_Attenborough___Official_Trailer(144p).mp4"
+        "image": "ocean.jpg",
+        "video": "OCEAN_with_David_Attenborough___Official_Trailer(144p).mp4"
     },
     {
         "id": 8,
@@ -148,8 +148,8 @@ const fallbackTitles = [
         "year": 2025,
         "duration": "6 episodes",
         "description": "A former US president leads the investigation into a devastating cyberattack.",
-        "image": "images/day.webp",
-        "video": "images/movies/15-second/ZERO_DAY___Official_Trailer___Netflix(144p).mp4"
+        "image": "day.webp",
+        "video": "ZERO_DAY___Official_Trailer___Netflix(144p).mp4"
     },
     {
         "id": 9,
@@ -159,7 +159,7 @@ const fallbackTitles = [
         "year": 2024,
         "duration": "2h 46m",
         "description": "Paul Atreides joins the Fremen as he seeks revenge and faces a dangerous destiny.",
-        "image": "images/dune.jpg",
+        "image": "dune.jpg",
     },
     {
         "id": 10,
@@ -169,7 +169,7 @@ const fallbackTitles = [
         "year": 2024,
         "duration": "1h 44m",
         "description": "A Nepali mother and record-setting climber takes on Everest again.",
-        "image": "images/queen.jpg",
+        "image": "queen.jpg",
     },
     {
         "id": 11,
@@ -179,8 +179,8 @@ const fallbackTitles = [
         "year": 2025,
         "duration": "2h 35m",
         "description": "A veteran driver returns to Formula One to help a struggling team and its young star.",
-        "image": "images/f1.jpg",
-        "video": "images/movies/15-second/F1®_The_Movie___Main_Trailer(144p).mp4"
+        "image": "f1.jpg",
+        "video": "F1®_The_Movie___Main_Trailer(144p).mp4"
     },
     {
         "id": 12,
@@ -190,8 +190,8 @@ const fallbackTitles = [
         "year": 2025,
         "duration": "1h 41m",
         "description": "Four misfits are pulled into a block-shaped world and must work together to get home.",
-        "image": "images/minecraft.jpg",
-        "video": "images/movies/15-second/A_Minecraft_Movie_-_Official_Teaser_Trailer__2025__Jack_Black,_Jason_Momoa(144p).mp4"
+        "image": "minecraft.jpg",
+        "video": "A_Minecraft_Movie_-_Official_Teaser_Trailer__2025__Jack_Black,_Jason_Momoa(144p).mp4"
     }
 ];
 
