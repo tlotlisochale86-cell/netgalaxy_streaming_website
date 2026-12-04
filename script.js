@@ -30,7 +30,7 @@ const fallbackTitles = [
         "duration": "In cinemas 25 Dec",
         "description": "The famous game spills into the real world and the players must face it again.",
         "image": "jemanji.webp",
-        "video": "movies/15-second/JUMANJI__OPEN_WORLD_-_New_Trailer__4K_(144p).mp4"
+        "video": "JUMANJI__OPEN_WORLD_-_New_Trailer__4K_(144p).mp4"
     },
     {
         "id": 16,
@@ -96,7 +96,7 @@ const fallbackTitles = [
         "duration": "10 episodes",
         "description": "A nature series exploring the wildlife and landscapes of North and South America.",
         "image": "ameri.webp",
-        "video": "/movies/15-second/Tom_Hanks_Narrates_This_Epic_10-Part_Event___First_Look___The_Americas___NBC(144p).mp4"
+        "video": "Tom_Hanks_Narrates_This_Epic_10-Part_Event___First_Look___The_Americas___NBC(144p).mp4"
     },
     {
         "id": 4,
