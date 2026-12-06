@@ -52,12 +52,12 @@
                 <div class="intro">
                     <h1>Welcome to NetGalaxy</h1>
                     <p>
-                        Here you can look at movies, series and documentaries
-                        in one place. Search for something, read about it and
-                        keep the ones you like in your own list.
+                        Find a film for tonight, discover a new series, or
+                        revisit an old favourite. Everything you are in the mood
+                        for is waiting in one cosy corner of the galaxy.
                     </p>
-                    <a class="mybtn" href="browse.html">Browse titles</a>
-                    <a class="mybtn" href="mylist.html">My List</a>
+                    <a class="mybtn" href="browse.html">Explore films and shows</a>
+                    <a class="mybtn" href="mylist.html">View my list</a>
                 </div>
 
             </div>
@@ -68,8 +68,8 @@
             <div class="container">
 
                 <div class="heading">
-                    <h2>Popular right now</h2>
-                    <a href="browse.html">See all titles</a>
+                    <h2>Worth watching tonight</h2>
+                    <a href="browse.html">Browse everything</a>
                 </div>
 
                 <div class="row g-4" id="trendingGrid"></div>
@@ -82,24 +82,24 @@
             <div class="container">
 
                 <div class="box" id="about">
-                    <h2>About us</h2>
+                    <h2>A small guide to NetGalaxy</h2>
                     <p>
-                        NetGalaxy is a school project. It is a pretend streaming
-                        website made by students for a web design assignment.
-                        You can look through the titles, search for one, pick a
-                        genre and save your favourites in My List.
+                        This is a student-made movie discovery website, created
+                        as part of a web design project. It gives you a simple
+                        way to explore a collection, search by genre and save
+                        the titles that catch your eye.
                     </p>
-                    <p>Nothing here is real streaming and nothing costs money.</p>
+                    <p>No subscription, payment or real streaming account is involved.</p>
                 </div>
 
                 <div class="row g-4">
 
                     <div class="col-md-6">
                         <div class="box" id="signin">
-                            <h2>Sign in</h2>
+                            <h2>Try the sign-in form</h2>
                             <div class="note">
-                                This is only a demo form. No account is made, so
-                                please do not type a real password.
+                                Just a friendly demo: you can try it without creating
+                                an account. Please use sample details, not a password.
                             </div>
 
                             <form id="signinForm" novalidate>
@@ -109,7 +109,7 @@
                                 <label for="demoEmail">Email address</label>
                                 <input id="demoEmail" class="form-control" type="email" required placeholder="name@example.com">
 
-                                <button class="mybtn dark" type="submit">Continue</button>
+                                <button class="mybtn dark" type="submit">Give it a try</button>
 
                                 <p id="formMessage" class="msg" aria-live="polite"></p>
                             </form>
@@ -118,13 +118,13 @@
 
                     <div class="col-md-6">
                         <div class="box" id="help">
-                            <h2>Help</h2>
-                            <p>Not sure what to do? Try this:</p>
+                            <h2>Need a hand?</h2>
+                            <p>Here is the quickest way around:</p>
                             <ul>
                                 <li>Go to Browse and type in the search box</li>
                                 <li>Pick a genre from the drop-down list</li>
                                 <li>Click a poster to read more about it</li>
-                                <li>Press Add to list to keep it for later</li>
+                                <li>Choose Save for later to keep it for another evening</li>
                                 <li>Your list stays saved in this browser</li>
                             </ul>
                             <p>
@@ -169,7 +169,7 @@
 
                     <video id="modalVideo" class="video d-none" controls playsinline preload="metadata"></video>
 
-                    <button id="modalListBtn" class="mybtn dark" type="button">Add to list</button>
+                    <button id="modalListBtn" class="mybtn dark" type="button">Save for later</button>
                     <p id="trailerUnavailable" class="modal-note d-none" role="status">
                         This local trailer file is not available yet. Add the matching MP4 file to the videos folder.
                     </p>
