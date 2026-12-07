@@ -6,7 +6,7 @@ const fallbackTitles = [
         "type": "Film",
         "year": 2026,
         "duration": "In cinemas 18 Dec",
-        "description": "Earth's heroes face a threat so serious that old rivals and new allies must stand together.",
+        "description": "Earth's heroes must work together to face a new threat.",
         "image": "aven.webp",
         "video": "Avengers__Doomsday___Final_Trailer___In_Theaters_December_18(144p).mp4"
     },
@@ -17,7 +17,7 @@ const fallbackTitles = [
         "type": "Film",
         "year": 2026,
         "duration": "In cinemas 18 Dec",
-        "description": "A new chapter unfolds as power, loyalty and the cost of change reshape life on Arrakis.",
+        "description": "Paul's story continues as he faces questions of power and loyalty on Arrakis.",
         "image": "Dune-part-3.webp",
         "video": "Dune__Part_Three___Final_Trailer(144p).mp4"
     },
@@ -28,7 +28,7 @@ const fallbackTitles = [
         "type": "Film",
         "year": 2026,
         "duration": "In cinemas 25 Dec",
-        "description": "The familiar game breaks free into the real world, bringing a fresh adventure to the whole group.",
+        "description": "The players return to the game, which has now spread into the real world.",
         "image": "jemanji.webp",
         "video": "JUMANJI__OPEN_WORLD_-_New_Trailer__4K_(144p).mp4"
     },
@@ -39,7 +39,7 @@ const fallbackTitles = [
         "type": "Film",
         "year": 2026,
         "duration": "In cinemas 23 Dec",
-        "description": "Red discovers that family life can be every bit as unpredictable as his biggest adventures.",
+        "description": "Red faces a new challenge when he adjusts to family life.",
         "image": "Angry-birds-3.jpg",
         "video": "The_Angry_Birds_Movie_3___Official_Trailer_2__2026_Movie_(144p).mp4"
     },
@@ -50,7 +50,7 @@ const fallbackTitles = [
         "type": "Film",
         "year": 2026,
         "duration": "Netflix 18 Dec",
-        "description": "A detective in a glowing retro-futuristic city follows clues into a twisting murder mystery.",
+        "description": "A detective in a futuristic city investigates a murder.",
         "image": "ray-gunn.webp",
         "video": "Ray_Gunn___Official_Trailer___Netflix(144p).mp4"
     },
@@ -61,7 +61,7 @@ const fallbackTitles = [
         "type": "Film",
         "year": 2026,
         "duration": "Disney+ 4 Dec",
-        "description": "Greg's family heads away for the holidays, where festive plans quickly turn into funny chaos.",
+        "description": "Greg's family holiday brings new problems and plenty of laughs.",
         "image": "dairy-whipy.webp",
         "video": "Diary_of_a_Wimpy_Kid_Christmas__The_Getaway___Streaming_December_4_on_Disney_(144p).mp4"
     },
@@ -72,7 +72,7 @@ const fallbackTitles = [
         "type": "Film",
         "year": 2026,
         "duration": "2h 08m",
-        "description": "A close-knit crew follows a mysterious signal far beyond familiar space.",
+        "description": "A crew follows a signal beyond the edge of known space.",
         "image": "beyond-uknown.webp",
         "video": "Beyond_The_Unknown(144p).mp4"
     },
@@ -83,7 +83,7 @@ const fallbackTitles = [
         "type": "Film",
         "year": 2025,
         "duration": "2h 17m",
-        "description": "A disposable worker on a distant colony begins to question his repeated deaths and uncertain identity.",
+        "description": "A worker on a space colony is given a new body each time he dies.",
         "image": "mic-17.jpg",
         "video": "Mickey_17___Official_Trailer(144p).mp4"
     },
@@ -94,7 +94,7 @@ const fallbackTitles = [
         "type": "Documentary",
         "year": 2025,
         "duration": "10 episodes",
-        "description": "Meet the remarkable wildlife and varied landscapes found across North and South America.",
+        "description": "A look at wildlife and landscapes across North and South America.",
         "image": "ameri.webp",
         "video": "Tom_Hanks_Narrates_This_Epic_10-Part_Event___First_Look___The_Americas___NBC(144p).mp4"
     },
@@ -105,7 +105,7 @@ const fallbackTitles = [
         "type": "Series",
         "year": 2025,
         "duration": "4 episodes",
-        "description": "A family struggles to understand how its life has changed when a teenage son is accused of a serious crime.",
+        "description": "A family tries to understand what happened after their teenage son is arrested.",
         "image": "adole.webp",
         "video": "Adolescence___Official_Trailer___Netflix(144p).mp4"
     },
@@ -116,7 +116,7 @@ const fallbackTitles = [
         "type": "Film",
         "year": 2025,
         "duration": "2h 50m",
-        "description": "Ethan Hunt and his team race around the world to stop an artificial intelligence from taking control.",
+        "description": "Ethan Hunt and his team try to stop an artificial intelligence from taking control.",
         "image": "tomcruise.webp",
     },
     {
@@ -126,7 +126,7 @@ const fallbackTitles = [
         "type": "Series",
         "year": 2025,
         "duration": "10 episodes",
-        "description": "A new studio boss tries to protect creative dreams while managing demanding stars and mounting pressures.",
+        "description": "A new studio boss deals with business decisions and difficult personalities.",
         "image": "stu.jpg",
     },
     {
@@ -136,7 +136,7 @@ const fallbackTitles = [
         "type": "Documentary",
         "year": 2025,
         "duration": "1h 35m",
-        "description": "David Attenborough reveals the ocean's wonders, the challenges it faces and the hope for recovery.",
+        "description": "David Attenborough looks at ocean life, the problems it faces and how it might recover.",
         "image": "ocean.jpg",
         "video": "OCEAN_with_David_Attenborough___Official_Trailer(144p).mp4"
     },
@@ -147,7 +147,7 @@ const fallbackTitles = [
         "type": "Series",
         "year": 2025,
         "duration": "6 episodes",
-        "description": "A former US president leads a high-stakes investigation after a devastating cyberattack shakes the country.",
+        "description": "A former US president leads an investigation into a major cyberattack.",
         "image": "day.webp",
         "video": "ZERO_DAY___Official_Trailer___Netflix(144p).mp4"
     },
@@ -158,7 +158,7 @@ const fallbackTitles = [
         "type": "Film",
         "year": 2024,
         "duration": "2h 46m",
-        "description": "Paul joins the Fremen, seeking justice while confronting the power and danger of his destiny.",
+        "description": "Paul joins the Fremen and faces a difficult future on Arrakis.",
         "image": "dune.jpg",
     },
     {
@@ -168,7 +168,7 @@ const fallbackTitles = [
         "type": "Documentary",
         "year": 2024,
         "duration": "1h 44m",
-        "description": "A Nepali mother and record-setting climber faces Everest once more, balancing courage, family and ambition.",
+        "description": "A Nepali mother and climber returns to Everest for another attempt.",
         "image": "queen.jpg",
     },
     {
@@ -178,9 +178,8 @@ const fallbackTitles = [
         "type": "Film",
         "year": 2025,
         "duration": "2h 35m",
-        "description": "A veteran driver returns to Formula One, helping a struggling team and guiding its ambitious young talent.",
+        "description": "A veteran driver returns to help a Formula One team and its young driver.",
         "image": "f1.jpg",
-        "video": "F1®_The_Movie___Main_Trailer(144p).mp4"
     },
     {
         "id": 12,
@@ -189,7 +188,7 @@ const fallbackTitles = [
         "type": "Film",
         "year": 2025,
         "duration": "1h 41m",
-        "description": "Four unlikely friends find themselves in a block-built world and must work together to find their way home.",
+        "description": "Four friends enter a block-built world and work together to find their way home.",
         "image": "minecraft.jpg",
         "video": "A_Minecraft_Movie_-_Official_Teaser_Trailer__2025__Jack_Black,_Jason_Momoa(144p).mp4"
     }
@@ -515,24 +514,17 @@ if (searchInput && genreFilter) {
     });
 }
 
-const signinForm = document.getElementById("signinForm");
+const contactForm = document.getElementById("contactForm");
 
-if (signinForm) {
+if (contactForm) {
 
-    signinForm.addEventListener("submit", event => {
+    contactForm.addEventListener("submit", event => {
         event.preventDefault();
 
-        const name = document.getElementById("demoName");
-        const email = document.getElementById("demoEmail");
-        const message = document.getElementById("formMessage");
+        const name = document.getElementById("contactName").value.trim();
+        const message = document.getElementById("contactFormMessage");
 
-        if (name.value.trim().length < 2 || !email.checkValidity() || email.value.trim() === "") {
-            message.textContent = "Please type a name (2 letters or more) and a proper email address.";
-            message.className = "msg bad";
-            return;
-        }
-
-        message.textContent = "Thanks " + name.value.trim() + ", the demo form worked. No account was made.";
+        message.textContent = "Thanks, " + name + ". This sample form does not send messages.";
         message.className = "msg good";
     });
 
